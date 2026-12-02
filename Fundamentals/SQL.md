@@ -1,44 +1,5 @@
-# SQL Bootcamp for Data Engineers (MySQL): Complete Study Notes and Follow-Along Guide
+# SQL Bootcamp for Data Engineers (MySQL): Complete Study Notes
 
-*Built from the 6-hour “SQL Bootcamp: The Ultimate Guide” transcript. Written as if you are 15 and brand new to SQL: every idea gets a real-life analogy, a diagram, exact code, the errors the presenter hit (and how he fixed them), and interview questions.*
-
-## How to Use These Notes
-
-- This is a **hands-on course**, so the notes are a **follow-along guide**. Open MySQL Workbench next to this doc and **type every query yourself**. You master SQL by doing SQL.
-- Each section follows the same recipe: **Big idea → Analogy → Numbered steps with exact code → Why we do it → ⚠️ Errors you may hit → ✅ Checkpoint → Interview questions**.
-- Legend: 🌟 = real-life analogy or example, 💡 = “Simple English” jargon buster, ⚠️ = error, trap or common mistake, ✅ = checkpoint (what you should see on your screen), 🎯 = interview tip.
-- Anything I added that was **not** said in the video is marked *(extra)*. That includes corrections, so you can tell the difference between the presenter’s words and my additions.
-- All code uses **MySQL 8.0** syntax, because that is what the course uses. Other databases (SQL Server, PostgreSQL) differ in small ways, and I flag the big ones.
-- The presenter’s tip: draw the diagrams in your own notebook. Revisit the hard parts (GROUP BY vs HAVING, window frames, CTEs) at least ten times.
-
-### Prerequisites checklist (before you start)
-
-| ✔ | Need | Notes |
-| --- | --- | --- |
-| ☐ | A computer (the video uses **Windows** and the Windows MySQL Installer) | macOS and Linux have equivalent installers *(extra)* |
-| ☐ | Internet connection | To download MySQL and the course files |
-| ☐ | **Zero SQL experience is fine** | The course starts from “what is a database?” |
-| ☐ | The presenter’s **GitHub repo “SQL Bootcamp”** | Folders: **source setup** (the SQL file that builds the practice database), **SQL notes** (PDF slides), **scripts** (one .sql file per chapter). Download everything with **Code → Download ZIP** |
-| ☐ | A **MySQL root password** you will remember | You will type it several times |
-| ☐ | A notebook for diagrams | Draw the tables by hand |
-
-### Fixing the Auto-Caption Typos
-
-| Transcript says | It actually means |
-| --- | --- |
-| MSXL, MS Excel | Microsoft **Excel** |
-| MSSQL | Microsoft **SQL Server** (a different database product) |
-| vchar, vcare, var car, vchair | **VARCHAR** |
-| wear clause, wear condition | **WHERE** clause |
-| ax, aix, astricks, a strings | **\*** (asterisk), as in `SELECT *` |
-| dim customer, dim product, fact sales | Tables **dim\_customer**, **dim\_product**, **fact\_sales** |
-| CT, CTS, CTE table | **CTE** (common table expression) |
-| 10th rank, D rank | **DENSE\_RANK()** |
-| ddup, dduplicate | **dedup** / de-duplicate |
-| SIS | the **sys** system schema |
-| lead call | **LeetCode** |
-| age greater than 80 (check constraint example) | Almost certainly **age greater than 18** *(extra)* |
-| “Anlam / An Lamba” | the presenter’s name (ignore it) |
 
 ## The Big Picture: What You Will Build
 
