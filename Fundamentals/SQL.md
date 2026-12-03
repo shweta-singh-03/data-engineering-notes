@@ -120,20 +120,6 @@ The key insight: **storing** data is easy. The pain is **retrieving** and **upda
 
 A database looks like Excel (tables of rows and columns) but adds powers such as **indexing, primary keys, NULL handling and constraints** (all explained later) and a language to talk to the data.
 
-💡 **Simple English**
-
-- **Table**: a grid of data about one thing (students, products).
-- **Row / record**: one item in the table (one student).
-- **Column / field**: one attribute (name, marks).
-- **Schema**: in MySQL, another word for a **database**.
-
-**Example table `students`** *(extra)*
-
-| roll\_no | name | marks |
-| --- | --- | --- |
-| 1 | Aman | 92 |
-| 2 | Riya | 78 |
-| 3 | Sam | 95 |
 
 ### 2.2 What is SQL?
 
